@@ -4,6 +4,21 @@ Tally helps small professional-services firms catch billing mistakes before time
 
 [Live prototype](https://tally-invoicing.vercel.app) · [Figma design reference](https://figma.com/design/tally) · [Original team repository](https://github.com/kaiiitlynng/tally)
 
+## Original prototype table of contents
+
+1. [The problem](https://github.com/kaiiitlynng/tally#the-problem)
+2. [Who it's for](https://github.com/kaiiitlynng/tally#who-its-for)
+3. [Core features](https://github.com/kaiiitlynng/tally#core-features)
+4. [Screenshots](https://github.com/kaiiitlynng/tally#screenshots)
+5. [A walkthrough of the billing cycle](https://github.com/kaiiitlynng/tally#a-walkthrough-of-the-billing-cycle)
+6. [Product decisions](https://github.com/kaiiitlynng/tally#product-decisions)
+7. [Tech stack](https://github.com/kaiiitlynng/tally#tech-stack)
+8. [How it was built](https://github.com/kaiiitlynng/tally#how-it-was-built)
+9. [Architecture](https://github.com/kaiiitlynng/tally#architecture)
+10. [Running it locally](https://github.com/kaiiitlynng/tally#running-it-locally)
+11. [Project structure](https://github.com/kaiiitlynng/tally#project-structure)
+12. [Scope and limitations](https://github.com/kaiiitlynng/tally#scope-and-limitations)
+
 ## The prototype
 
 Employees upload or enter time and answer questions about individual entries. Partners check submissions, review flagged invoice lines, preview the dollar impact of corrections, and open approved invoices from previous billing cycles. The demo uses seeded browser data and simulated integrations.
