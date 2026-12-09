@@ -106,7 +106,7 @@ with entries_tab:
     current = review.current(row)
     defaults = current or original
     st.caption(f"Original · {original.hours} hours × ${original.rate} · ${amount(original):,.2f} · {original.description}")
-    form_key = f"edit:{batch}:{row}:{review.audit_json().count('timestamp_utc')}"
+    form_key = f"edit:{batch}:{row}:{review.revision}"
     with st.container():
         values = {field: st.text_input(field.title(), str(getattr(defaults, field)),
                                        key=f"{form_key}:{field}") for field in FIELDS}

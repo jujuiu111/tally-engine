@@ -1,7 +1,8 @@
 """Parse tabular input and validate mapped records."""
+import csv
 from datetime import date, datetime
 from decimal import Decimal
-from io import BytesIO
+from io import BytesIO, StringIO
 from pathlib import Path
 
 import pandas as pd
@@ -36,8 +37,16 @@ FIELDS = tuple(Entry.model_fields)
 def read_table(name: str, content: bytes) -> pd.DataFrame:
     suffix = Path(name).suffix.lower()
     if suffix == ".csv":
-        frame = pd.read_csv(BytesIO(content), dtype=str, keep_default_na=False, index_col=False,
-                            on_bad_lines="error")
+        records = csv.reader(StringIO(content.decode("utf-8-sig"), newline=""), strict=True)
+        headers = next(records, [])
+        if not headers or len(headers) != len(set(headers)) or any(not name.strip() for name in headers):
+            raise ValueError("CSV headers must be unique and non-empty.")
+        rows = []
+        for number, record in enumerate(records, 2):
+            if len(record) != len(headers):
+                raise ValueError(f"CSV record {number} has {len(record)} fields, expected {len(headers)}.")
+            rows.append(record)
+        frame = pd.DataFrame(rows, columns=headers)
     elif suffix in {".xlsx", ".xls"}:
         engine = "openpyxl" if suffix == ".xlsx" else "xlrd"
         frame = pd.read_excel(BytesIO(content), engine=engine, dtype=object, keep_default_na=False)

@@ -55,6 +55,10 @@ class Review:
         })
         self._changes[row_id] = proposed
 
+    @property
+    def revision(self) -> int:
+        return len(self._audit)
+
     def audit_json(self) -> str:
         return json.dumps(self._audit, indent=2)
 
