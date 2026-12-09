@@ -1,12 +1,59 @@
-# TALLY Engine
+# Tally
 
-TALLY Engine is an independent Python backend and Streamlit dashboard for reviewing synthetic timesheets before invoicing. The product idea originated with the team behind the Ramp × Berkeley hackathon project [TALLY](https://github.com/kaiiitlynng/tally). TALLY Engine was implemented independently.
+Tally helps small professional-services firms catch billing mistakes before time entries become client invoices. The Ramp × Berkeley hackathon team built a clickable prototype with partner and employee views, seeded demo data, and a full monthly billing cycle.
 
-## Hackathon prototype
+[Live prototype](https://tally-invoicing.vercel.app) · [Figma design reference](https://figma.com/design/tally) · [Original team repository](https://github.com/kaiiitlynng/tally)
 
-The team prototype illustrates how employees submit time and how partners resolve billing issues. The [prototype README and screenshot gallery](docs/prototype.md) cover both roles and the full demo cycle.
+## The prototype
 
-![Prototype invoice review showing a suggested hours correction and its dollar impact](docs/screenshots/partner-invoice-review.png)
+Employees upload or enter time and answer questions about individual entries. Partners check submissions, review flagged invoice lines, preview the dollar impact of corrections, and open approved invoices from previous billing cycles. The demo uses seeded browser data and simulated integrations.
+
+### Try the billing cycle
+
+1. Open the live prototype in **View as Partner** and select **Ready for Review**.
+2. Open an invoice and review the suggested change from 20 hours to 2. The preview shows the line amount changing from $12,400 to $1,240.
+3. Use **More options** to ask the employee about the entry. Switch to **View as Employee** and reply in **Messages**.
+4. Switch back to the partner view, finish the review, and find the invoice under **Approved Invoices**.
+
+Read the [full prototype README](docs/prototype.md) for the product decisions, architecture, and demo limitations.
+
+## Screenshots
+
+### Partner home
+
+![Partner home](docs/screenshots/partner-home.png)
+
+### Clients and projects
+
+![Clients and projects](docs/screenshots/partner-projects.png)
+
+### Time entries
+
+![Time entries](docs/screenshots/partner-time-entries.png)
+
+### Invoice review
+
+![Invoice review](docs/screenshots/partner-invoice-review.png)
+
+### Approved invoices
+
+![Approved invoices](docs/screenshots/partner-approved-invoices.png)
+
+### Manage team
+
+![Manage team](docs/screenshots/partner-manage-team.png)
+
+### Employee home
+
+![Employee home](docs/screenshots/employee-home.png)
+
+### Employee messages
+
+![Employee messages](docs/screenshots/employee-messages.png)
+
+## TALLY Engine
+
+This repository contains an independent Python implementation of timesheet ingestion, anomaly detection, and approval-based invoice review. Run the Streamlit dashboard below to try it with synthetic data.
 
 ## Run locally
 

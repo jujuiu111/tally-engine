@@ -6,8 +6,7 @@ Tally checks a small firm's time entries before they go out as client invoices. 
 
 Built for the Ramp x BBS Hackathon. Tally is a working, clickable front-end prototype with two roles (partner and employee), seeded demo data, and a full monthly billing cycle you can walk through end to end.
 
-🌐 Live app: tally-invoicing.vercel.app
-📂 Figma: figma.com/design/tally
+[Live prototype](https://tally-invoicing.vercel.app) · [Figma design reference](https://figma.com/design/tally) · [Original team repository](https://github.com/kaiiitlynng/tally)
 
 Invoice review: Tally asks "Did Nora mean 2 hours, not 20?" and shows the $12,400 → $1,240 impact
 
