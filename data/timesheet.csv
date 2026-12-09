@@ -1,0 +1,12 @@
+employee,date,project,hours,rate,description
+SYN-001,2026-11-02,Atlas,40,100,Implement invoice export validation
+SYN-001,2026-11-03,Atlas,4,100,Write invoice export tests
+SYN-001,2026-11-03,Atlas,4,100,Write invoice export tests
+SYN-001,2026-11-04,Atlas,4,180,Review invoice export schema
+SYN-002,2026-11-04,Beacon,7,80,Reconcile sample delivery records
+SYN-002,2026-11-04,Beacon,6,80,Update sample delivery records
+SYN-002,2026-11-05,Beacon,5.5,80,Admin
+SYN-002,2026-11-06,Beacon,6,80,Write delivery checklist notes
+SYN-001,2026-11-06,Atlas,4,100,QA handoff
+SYN-001,2026-11-09,Atlas,4,120,Build invoice test fixture
+SYN-003,2026-11-10,Coast,2,135,Prepare synthetic onboarding guide

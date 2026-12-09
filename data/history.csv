@@ -1,0 +1,7 @@
+employee,date,project,hours,rate,description
+SYN-001,2026-10-01,Atlas,4,100,Prepare synthetic test records
+SYN-001,2026-10-02,Atlas,4.25,100,Review synthetic test records
+SYN-001,2026-10-05,Atlas,3.75,105,Document synthetic test results
+SYN-002,2026-10-01,Beacon,6,80,Draft sample delivery notes
+SYN-002,2026-10-02,Beacon,5.5,80,Review sample delivery checklist
+SYN-002,2026-10-05,Beacon,6,80,Update sample delivery checklist

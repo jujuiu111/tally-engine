@@ -1,0 +1,12 @@
+row,kinds,corrected_hours,corrected_rate,exclude
+2,decimal_error|daily_hours,4,,
+3,,,,
+4,duplicate,,,yes
+5,unusual_rate,,100,
+6,daily_hours,5,,
+7,daily_hours,,,
+8,vague_description,,,
+9,,,,
+10,,,,
+11,unusual_rate,,100,
+12,,,,
