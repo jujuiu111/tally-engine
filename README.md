@@ -2,7 +2,7 @@
 
 Tally helps small professional-services firms catch billing mistakes before time entries become client invoices. The Ramp × Berkeley hackathon team built a clickable prototype with partner and employee views, seeded demo data, and a full monthly billing cycle.
 
-🌐**Live prototype:** https://tally-invoicing.vercel.app
+🌐 **Live prototype:** https://tally-invoicing.vercel.app
 
 📂 **Figma design:** [figma.com/design/tally](figma.com/design/tally)
 
