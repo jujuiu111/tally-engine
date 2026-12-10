@@ -4,7 +4,7 @@ Tally helps small professional-services firms catch billing mistakes before time
 
 🌐 **Live prototype:** https://tally-invoicing.vercel.app
 
-📂 **Figma design:** [figma.com/design/tally](https://figma.com/design/tally)
+📂 **Figma design:** [figma.com/design/tally](https://www.figma.com/design/eWPRE9opW6vilWvEk4bOZB/Tally--BBS-x-Ramp-Hackathon?node-id=40-4&t=KJivWUrtgT1gvfiF-1)
 
 **[Python billing engine](#tally-engine)** · [Run it locally](#run-locally)
 
