@@ -6,6 +6,10 @@ Tally helps small professional-services firms catch billing mistakes before time
 
 📂 **Figma design:** [figma.com/design/tally](https://figma.com/design/tally)
 
+**[Python billing engine](#tally-engine)** · [Run it locally](#run-locally)
+
+The live demo showcases the browser prototype. The Python engine runs timesheet validation, anomaly detection, and approval-based invoice review locally.
+
 ## Table of contents
 
 1. [The problem](#the-problem)
